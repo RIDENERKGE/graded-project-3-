@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3</title>
+        <link href="<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+,<link rel="stylesheet" href="graded3.css">
+</head>
+<body>
+    <div class = "header">
+    <h1>MEME GENERATOR</h1>
+    <p>Fill out the form to start seeing memes</p>
+    </div>
+    <section class="container">
+        <form id="meme-form">
+            <div class ="group-form">
+            <label for = "link-to-pic" class="form-label">Image URL Here:</label>
+      <div class="Text-goes-here">
+            <input type="url" class="form-control" id="upload-img" placeholder="Your URL goes here" required>
+      </div>
+            </div>
+            <div class ="group-form">
+            <label for ="text-on-top" class="form-label">Text on top:</label>
+            <div class = "Text-goes-here">
+                <input type=" text" class="form-control"id="text-top" placeholder="Your Top Text Goes Here (optional)">
+            </div>
+            </div>
+            <div class="group-form">
+                <label for="text-on-bottom" class="form-label">Text on Bottom:</label>
+<div class ="Text-goes-here">
+    <input type="text" class="form-control" id="text-bottom" placeholder="Your bottom text goes here (optional)">
+</div>
+            </div> 
+            <div class="group-form">
+                <label class = "form-label">&nbsp;</label>
+        <div class="submit-button">
+            <input type="submit" class="btn btn-success"value="Submit">
+        </div>
+            </div>
+        </form>
+<div class="line"></div>
+    </section>
+    <section class = "meme-gallery">
+        <ul class ="meme-gallery"></ul>
+        <script src="graded3.js"></script>
+</body>
+</html>

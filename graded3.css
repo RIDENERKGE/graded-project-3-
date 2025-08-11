@@ -1,0 +1,22 @@
+h1{
+    font-size: 50px;
+    font-family: fantasy;
+    text-align: center;
+    padding: 10px 10px 10px;
+    color:deeppink
+    
+}
+p{
+    text-align: center;
+    font-size: large;
+    color: deeppink
+}
+html{
+    color: deeppink;
+    font-family: fantasy;
+    font-size: x-large;
+    text-rendering: optimizeLegibility;
+}
+body{
+    background-color:gainsboro
+}

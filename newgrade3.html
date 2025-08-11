@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            margin:20px auto;
+            width: 400px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: blue;
+        }
+        .container{
+            display:block;
+            font-weight:bold;
+            margin-bottom: 10px;
+        }
+        .container input {
+            width:100%;
+            box-sizing:border-box;
+            margin-bottom: 20px;
+        }
+        #meme {
+            width: 100%;
+        }
+        .container button{
+            border-color: rgb(38, 8, 66);
+            border-style: groove;
+      
+        }
+        .container h1{
+            color: rgb(1, 12, 1);
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: xx-large;
+       
+        }
+        .container{
+            background-color:plum
+        }
+        .container p{
+            text-align: center;
+            font-size: larger;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: rgb(14, 1, 1);
+  }
+  .container{
+    position: absolute;
+    width: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+    </style>
+</head>
+<body>
+    <div class ="container">
+        <h1>Type Your Meme</h1>
+          <p>Fill out all the fields</p>
+        
+          <form id=" meme-generator"
+        <label>Type URL</label>
+        <input type="url" id="imageFileInput" placeholder="imageFileInput" required></input> 
+        <label>Top Text</label>
+          <input type="text" id="topTextInput" placeholder = "topTextInput" required></input>
+          <label>Bottom Text</label>
+          <input type="text" id="bottomTextInput" placeholder="bottomTextInput" required></input>
+          <canvas id = "meme"></canvas>
+          <button type ="submit">submit</button>
+    </form>
+          <script src="newgrade3.js"></script>
+          <div id="Gallery">
+          <div class = "meme">
+          <img src=""alt=">
+          </div>
+          </div>
+    </div>
+</body>
+</html>
